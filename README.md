@@ -2,8 +2,10 @@
 
 An academic result, not a record: these runs change the batch size on purpose, which the rules forbid for records.
 
-The benchmark fixes 524,288 tokens per step and counts steps. I reran one strong trainer with fewer and more tokens per
-step to see how much the step count depends on that choice.
+[Track 3 of modded-nanogpt](https://github.com/KellerJordan/modded-nanogpt/tree/master/records/track_3_optimization) trains
+a GPT to a val loss of 3.28 at 524,288 tokens per step and counts the steps. I reran one strong trainer, from
+[PR #408](https://github.com/KellerJordan/modded-nanogpt/pull/408), with fewer and more tokens per step to see how much the
+step count depends on that choice.
 
 ![val loss against step at four batch sizes](batch_scan.png)
 
